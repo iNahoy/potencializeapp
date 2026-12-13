@@ -1,0 +1,106 @@
+{
+  "1": [
+    { "name": "Atividade Curricular de Extensão 1 (ACE-1)", "value": "ACE1", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Cálculo 1", "value": "Calculo1", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Desenho Técnico", "value": "DesenhoTecnico", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Geometria Analítica e Cálculo Vetorial", "value": "GeometriaAnaliticaCalculoVetorial", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Química Geral 1", "value": "QuimicaGeral1", "carga_horaria": "60h", "prerequisite": [] }
+  ],
+  "2": [
+    { "name": "Cálculo 2", "value": "Calculo2", "carga_horaria": "60h", "prerequisite": ["Calculo1", "GeometriaAnaliticaCalculoVetorial"] },
+    { "name": "Física 1", "value": "Fisica1", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Higiene e Segurança do Trabalho", "value": "HigieneSegurancaTrabalho", "carga_horaria": "45h", "prerequisite": [] },
+    { "name": "Introdução à Álgebra Linear", "value": "IntroducaoAlgebraLinear", "carga_horaria": "30h", "prerequisite": ["GeometriaAnaliticaCalculoVetorial"] },
+    { "name": "Legislação para Engenharia", "value": "LegislacaoEngenharia", "carga_horaria": "30h", "prerequisite": [] },
+    { "name": "Metodologia Científica", "value": "MetodologiaCientifica", "carga_horaria": "30h", "prerequisite": [] },
+    { "name": "Programação em C", "value": "ProgramacaoC", "carga_horaria": "45h", "prerequisite": [] }
+  ],
+  "3": [
+    { "name": "Cálculo 3", "value": "Calculo3", "carga_horaria": "60h", "prerequisite": ["Calculo2"] },
+    { "name": "Cálculo Numérico Computacional", "value": "CalculoNumericoComputacional", "carga_horaria": "60h", "prerequisite": ["Calculo1", "IntroducaoAlgebraLinear"] },
+    { "name": "Circuitos Elétricos 1", "value": "CircuitosEletricos1", "carga_horaria": "90h", "prerequisite": ["Calculo1"] },
+    { "name": "Física Experimental 1", "value": "FisicaExperimental1", "carga_horaria": "30h", "prerequisite": ["Fisica1"] },
+    { "name": "Física 2", "value": "Fisica2", "carga_horaria": "60h", "prerequisite": ["Fisica1"] },
+    { "name": "Probabilidade e Estatística", "value": "ProbabilidadeEstatistica", "carga_horaria": "60h", "prerequisite": ["Calculo2"] }
+  ],
+  "4": [
+    { "name": "Cálculo 4", "value": "Calculo4", "carga_horaria": "60h", "prerequisite": ["Calculo3"] },
+    { "name": "Circuitos Elétricos 2", "value": "CircuitosEletricos2", "carga_horaria": "90h", "prerequisite": ["CircuitosEletricos1"] },
+    { "name": "Dispositivos Eletrônicos", "value": "DispositivosEletronicos", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos1", "Fisica2"] },
+    { "name": "Eletromagnetismo 1", "value": "Eletromagnetismo1", "carga_horaria": "60h", "prerequisite": ["Calculo3"] },
+    { "name": "Técnicas Digitais", "value": "TecnicasDigitais", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos1"] }
+  ],
+  "5": [
+    { "name": "Atividade Curricular de Extensão 2 (ACE-2)", "value": "ACE2", "carga_horaria": "60h", "prerequisite": ["HigieneSegurancaTrabalho"] },
+    { "name": "Eletromagnetismo 2", "value": "Eletromagnetismo2", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Eletrônica Analógica I", "value": "EletronicaAnalogica1", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos2", "DispositivosEletronicos"] },
+    { "name": "Laboratório de Eletromagnetismo", "value": "LaboratorioEletromagnetismo", "carga_horaria": "30h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Sinais e Sistemas", "value": "SinaisSistemas", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos2"] },
+    { "name": "Microcontroladores", "value": "Microcontroladores", "carga_horaria": "60h", "prerequisite": ["ProgramacaoC", "TecnicasDigitais"] }
+  ],
+  "6": [
+    { "name": "Atividade Curricular de Extensão 3 (ACE-3)", "value": "ACE3", "carga_horaria": "60h", "prerequisite": ["ACE2"] },
+    { "name": "Eletrônica Analógica II", "value": "EletronicaAnalogica2", "carga_horaria": "60h", "prerequisite": ["EletronicaAnalogica1"] },
+    { "name": "Instalações Elétricas", "value": "InstalacoesEletricas", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos2"] },
+    { "name": "Projeto de Dispositivos Programáveis", "value": "ProjetoDispositivosProgramaveis", "carga_horaria": "60h", "prerequisite": ["TecnicasDigitais"] },
+    { "name": "Servomecanismo", "value": "Servomecanismo", "carga_horaria": "60h", "prerequisite": ["SinaisSistemas"] },
+    { "name": "Introdução à Mecânica dos Sólidos", "value": "IntroducaoMecanicaSolidos", "carga_horaria": "60h", "prerequisite": ["Fisica2"] }
+  ],
+  "7": [
+    { "name": "Atividade Curricular de Extensão 4 (ACE-4)", "value": "ACE4", "carga_horaria": "60h", "prerequisite": ["ACE3"] },
+    { "name": "Eletrônica de Potência", "value": "EletronicaPotencia", "carga_horaria": "60h", "prerequisite": ["EletronicaAnalogica1"] },
+    { "name": "Introdução aos Fenômenos de Transporte", "value": "IntroducaoFenomenosTransporte", "carga_horaria": "60h", "prerequisite": ["Fisica2"] },
+    { "name": "Processamento Digital de Sinais 1", "value": "ProcessamentoDigitalSinais1", "carga_horaria": "60h", "prerequisite": ["SinaisSistemas"] },
+    { "name": "Sistemas de Controle 1", "value": "SistemasControle1", "carga_horaria": "60h", "prerequisite": ["Servomecanismo"] }
+  ],
+  "8": [
+    { "name": "Atividade Curricular de Extensão 5 (ACE-5)", "value": "ACE5", "carga_horaria": "60h", "prerequisite": ["ACE4"] },
+    { "name": "Conversão Eletromecânica de Energia", "value": "ConversaoEletromecanicaEnergia", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos2", "Eletromagnetismo1"] },
+    { "name": "Instrumentação e Medidas Eletromagnéticas", "value": "InstrumentacaoMedidasEletromagneticas", "carga_horaria": "60h", "prerequisite": ["Servomecanismo"] },
+    { "name": "Redes de Computadores", "value": "RedesComputadores", "carga_horaria": "60h", "prerequisite": ["ProbabilidadeEstatistica", "TecnicasDigitais"] },
+    { "name": "Princípios de Comunicação", "value": "PrincipiosComunicacao", "carga_horaria": "60h", "prerequisite": ["SinaisSistemas"] },
+    { "name": "Sistemas de Controle 2", "value": "SistemasControle2", "carga_horaria": "60h", "prerequisite": ["SistemasControle1"] }
+  ],
+  "9": [
+    { "name": "Atividade Curricular de Extensão 6 (ACE-6)", "value": "ACE6", "carga_horaria": "60h", "prerequisite": ["ACE5"] },
+    { "name": "Automação Industrial", "value": "AutomacaoIndustrial", "carga_horaria": "60h", "prerequisite": ["InstrumentacaoMedidasEletromagneticas", "RedesComputadores"] },
+    { "name": "Controle Digital", "value": "ControleDigital", "carga_horaria": "60h", "prerequisite": ["ProcessamentoDigitalSinais1", "SistemasControle2"] },
+    { "name": "Inteligência Artificial", "value": "InteligenciaArtificial", "carga_horaria": "60h", "prerequisite": ["ProgramacaoC"] },
+    { "name": "Laboratório de Eletrônica de Potência", "value": "LaboratorioEletronicaPotencia", "carga_horaria": "30h", "prerequisite": ["EletronicaPotencia"] },
+    { "name": "Projeto Final de Curso (PFC)", "value": "ProjetoFinalCurso", "carga_horaria": "30h", "prerequisite": ["Microcontroladores", "MetodologiaCientifica", "SistemasControle2"], "is_tcc_eso": true }
+  ],
+  "10": [
+    { "name": "Estágio Supervisionado Obrigatório (ESO)", "value": "ESOBacharelado", "carga_horaria": "300h", "prerequisite": ["EletronicaAnalogica1", "TecnicasDigitais"], "is_tcc_eso": true }
+  ],
+  "OPTATIVAS": [
+    { "name": "Acionamento de Máquinas Elétricas", "value": "AcionamentoMaquinasEletricas", "carga_horaria": "60h", "prerequisite": ["MaquinasEletricas"] },
+    { "name": "Antenas e Propagação", "value": "AntenasPropagacao", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo2"] },
+    { "name": "Comunicações Ópticas", "value": "ComunicacoesOticas", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo2"] },
+    { "name": "Complementos de Matemática", "value": "ComplementosMatematica", "carga_horaria": "60h", "prerequisite": ["Calculo3"] },
+    { "name": "Desenho e Construção de Circuitos Integrados", "value": "DesenhoConstrucaoCircuitosIntegrados", "carga_horaria": "60h", "prerequisite": ["EletronicaAnalogica2", "TecnicasDigitais"] },
+    { "name": "Educação das Relações Étnico-Raciais", "value": "EducacaoRelacoesEtnicoRaciais", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Eletromagnetismo Avançado", "value": "EletromagnetismoAvancado", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo2"] },
+    { "name": "Eletrônica para Comunicações", "value": "EletronicaComunicacoes", "carga_horaria": "60h", "prerequisite": ["EletronicaAnalogica2"] },
+    { "name": "Energia Solar Fotovoltaica", "value": "EnergiaSolarFotovoltaica", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Física Geral 4", "value": "Fisica4", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Física Moderna", "value": "FisicaModerna", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Instrumentação e Aquisição de Dados com LabVIEW", "value": "InstrumentacaoAquisicaoDadosLabVIEW", "carga_horaria": "60h", "prerequisite": ["EletronicaAnalogica1", "InstrumentacaoMedidasEletromagneticas"] },
+    { "name": "Introdução a Sistemas Embarcados", "value": "IntroducaoSistemasEmbarcados", "carga_horaria": "60h", "prerequisite": ["ProgramacaoC", "TecnicasDigitais"] },
+    { "name": "Introdução à Dinâmica Não Linear", "value": "IntroducaoDinamicaNaoLinear", "carga_horaria": "60h", "prerequisite": ["Calculo4"] },
+    { "name": "Introdução às Equações Diferenciais Parciais", "value": "IntroducaoEquacoesDiferenciaisParciais", "carga_horaria": "60h", "prerequisite": ["Calculo4"] },
+    { "name": "Laser e suas Aplicações em Engenharia", "value": "LaserAplicacoesEngenharia", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Linguagem Brasileira de Sinais - LIBRAS", "value": "LIBRAS", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Máquinas Elétricas", "value": "MaquinasEletricas", "carga_horaria": "60h", "prerequisite": ["ConversaoEletromecanicaEnergia"] },
+    { "name": "Máquinas Elétricas e Acionamentos para Eletrônica", "value": "MaquinasEletricasAcionamentosEletronica", "carga_horaria": "60h", "prerequisite": ["EletronicaPotencia"] },
+    { "name": "Máquinas Primárias", "value": "MaquinasPrimarias", "carga_horaria": "60h", "prerequisite": ["IntroducaoFenomenosTransporte", "MaquinasEletricas"] },
+    { "name": "Matemática Elementar", "value": "MatematicaEL", "carga_horaria": "60h", "prerequisite": [] },
+    { "name": "Óptica de Fourier", "value": "OpticaFourier", "carga_horaria": "60h", "prerequisite": ["Calculo4", "Eletromagnetismo1"] },
+    { "name": "Organização de Computadores e Programação Concorrente", "value": "OrganizacaoComputadoresProgramacaoConcorrente", "carga_horaria": "60h", "prerequisite": ["Microcontroladores"] },
+    { "name": "Plataformas de Internet das Coisas e Computação de Borda", "value": "PlataformasIoTComputacaoBorda", "carga_horaria": "60h", "prerequisite": ["Microcontroladores"] },
+    { "name": "Princípios de Engenharia de Micro-ondas", "value": "PrincipiosEngenhariaMicroondas", "carga_horaria": "60h", "prerequisite": ["Eletromagnetismo1"] },
+    { "name": "Processos Estocásticos", "value": "ProcessosEstocasticos", "carga_horaria": "60h", "prerequisite": ["ProbabilidadeEstatistica", "SinaisSistemas"] },
+    { "name": "Processamento Digital de Imagens", "value": "ProcessamentoDigitalImagens", "carga_horaria": "60h", "prerequisite": ["SinaisSistemas"] },
+    { "name": "Robótica", "value": "Robotica", "carga_horaria": "60h", "prerequisite": ["SistemasControle1"] },
+    { "name": "Síntese e Análise de Filtros Eletrônicos", "value": "SinteseAnaliseFiltrosEletronicos", "carga_horaria": "60h", "prerequisite": ["CircuitosEletricos2", "EletronicaAnalogica1"] }
+  ]
+}
