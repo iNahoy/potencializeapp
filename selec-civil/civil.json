@@ -119,4 +119,5 @@
       { "name": "Soldagem", "value": "Soldagem", "carga_horaria": "60h", "prerequisite": ["MateriaisConstrucao2"] },
       { "name": "Técnicas para resolução de circuitos elétricos", "value": "TecnicasResolucaoCircuitos", "carga_horaria": "60h", "prerequisite": ["Calculo1"] }
     ]
+
 }

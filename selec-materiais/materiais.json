@@ -103,4 +103,5 @@
         { "name": "Tecnologia de Vidros", "value": "TecnologiaVidros", "carga_horaria": "60h", "prerequisite": [] },
         { "name": "Trocadores de Calor", "value": "TrocadoresCalor", "carga_horaria": "60h", "prerequisite": [] }
     ]
+
 }
